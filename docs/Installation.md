@@ -38,6 +38,11 @@ A small 3D-printable example for a very small case can be found in Thingiverse h
 ![Main](img/main.jpg){: style="width:200px"}
 ![Size](img/size.png){: style="width:200px"}
 
+Housings made for specific meters:
+- [Zenner water meter with a clip-on EDC radio module](https://www.printables.com/model/1934615-esp32-cam-water-meter-reader-cap-for-zenner-edc-ai):
+  cap that sits on the register ring and is notched around the EDC, with a separate board tray
+  that has an RF shield floor against Wi-Fi dropouts. Parametric OpenSCAD source included.
+
 ### Focusing the lense
 
 The focus of the OV2640 needs to be adjusted, as it is normally set from ~40cm to infinity. In order to get an image that is big enough, it needs to be changed to about 10cm.
