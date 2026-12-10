@@ -7,7 +7,7 @@ After setting up the device (firmware, SD card, WLAN) the device will connect to
 With the buttons on the top you can navigate through 5 steps which guide you through the necessary setup:
 
 1. Create the [Reference Image](Reference-Image.md). It is the base for the position referencing and the identification of the digits and counters.
-1. Define two unique [Reference Marks](Alignment.md). They is used to align the individual camera images and identify the absolute positions.
+1. Define two unique [Reference Marks](Alignment.md). They are used to align the individual camera images and identify the absolute positions.
 1. Define [ROIs](ROI-Configuration.md) for the Digits. They will be used to digitize the digit part of your meter. If your meter has no digits, this step can be skipped.
 1. Define [ROIs](ROI-Configuration.md) for the Analog Counters. (Only required in case your meter has analog counters)</li>
 1. [General Settings](Configuration.md). Further configuration of your device.
