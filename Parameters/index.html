@@ -715,7 +715,16 @@
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#parameter-initialrotate">1.2.2 
+<a class="md-nav__link" href="#parameter-antialiasing">1.2.2 
+<span class="md-ellipsis">
+      
+        Parameter AntiAliasing
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#parameter-initialrotate">1.2.3 
 <span class="md-ellipsis">
       
         Parameter InitialRotate
@@ -724,7 +733,7 @@
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#parameter-searchfieldx">1.2.3 
+<a class="md-nav__link" href="#parameter-searchfieldx">1.2.4 
 <span class="md-ellipsis">
       
         Parameter SearchFieldX
@@ -733,7 +742,7 @@
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#parameter-searchfieldy">1.2.4 
+<a class="md-nav__link" href="#parameter-searchfieldy">1.2.5 
 <span class="md-ellipsis">
       
         Parameter SearchFieldY
@@ -2504,7 +2513,16 @@
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#parameter-initialrotate">1.2.2 
+<a class="md-nav__link" href="#parameter-antialiasing">1.2.2 
+<span class="md-ellipsis">
+      
+        Parameter AntiAliasing
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#parameter-initialrotate">1.2.3 
 <span class="md-ellipsis">
       
         Parameter InitialRotate
@@ -2513,7 +2531,7 @@
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#parameter-searchfieldx">1.2.3 
+<a class="md-nav__link" href="#parameter-searchfieldx">1.2.4 
 <span class="md-ellipsis">
       
         Parameter SearchFieldX
@@ -2522,7 +2540,7 @@
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#parameter-searchfieldy">1.2.4 
+<a class="md-nav__link" href="#parameter-searchfieldy">1.2.5 
 <span class="md-ellipsis">
       
         Parameter SearchFieldY
@@ -4137,8 +4155,24 @@ Check <a href="../Demo-Mode">here</a> for details.</p>
 <li><code>Off</code>: Disable alignment algorithm</li>
 </ul>
 <hr style="border:2px solid"/>
+<p><a id="Alignment-AntiAliasing"></a></p>
+<h3 id="parameter-antialiasing"><span class="enumerate-headings-plugin enumerate-heading-plugin">1.2.2</span> Parameter <code>AntiAliasing</code></h3>
+<p>Section: <a href="#section-alignment">1.2 Alignment</a></p>
+<p>Default Value: <code>false</code></p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This is an <strong>Expert Parameter</strong>! Only change it if you understand what it does!</p>
+</div>
+<p>Use bilinear interpolation instead of nearest-neighbor when rotating the image during
+alignment. This produces a sharper, less blocky aligned image, which reduces recognition
+scatter on analog dials - fewer borderline reads means fewer values held or corrected by
+post-processing.</p>
+<p>The nearest-neighbor rotation used when this is <code>false</code> is faster, but truncates each
+rotated pixel to its nearest source pixel, which can visibly soften/blur fine details such
+as pointer positions on analog dials.</p>
+<hr style="border:2px solid"/>
 <p><a id="Alignment-InitialRotate"></a></p>
-<h3 id="parameter-initialrotate"><span class="enumerate-headings-plugin enumerate-heading-plugin">1.2.2</span> Parameter <code>InitialRotate</code></h3>
+<h3 id="parameter-initialrotate"><span class="enumerate-headings-plugin enumerate-heading-plugin">1.2.3</span> Parameter <code>InitialRotate</code></h3>
 <p>Section: <a href="#section-alignment">1.2 Alignment</a></p>
 <p>Default Value: <code>0</code></p>
 <p>Unit: Degrees</p>
@@ -4153,7 +4187,7 @@ Check <a href="../Demo-Mode">here</a> for details.</p>
 <p>Initial rotation of image before alignment in degree (<code>-360</code> .. <code>+360</code>)</p>
 <hr style="border:2px solid"/>
 <p><a id="Alignment-SearchFieldX"></a></p>
-<h3 id="parameter-searchfieldx"><span class="enumerate-headings-plugin enumerate-heading-plugin">1.2.3</span> Parameter <code>SearchFieldX</code></h3>
+<h3 id="parameter-searchfieldx"><span class="enumerate-headings-plugin enumerate-heading-plugin">1.2.4</span> Parameter <code>SearchFieldX</code></h3>
 <p>Section: <a href="#section-alignment">1.2 Alignment</a></p>
 <p>Default Value: <code>20</code></p>
 <p>Unit: Pixels</p>
@@ -4170,7 +4204,7 @@ Check <a href="../Demo-Mode">here</a> for details.</p>
 </div>
 <hr style="border:2px solid"/>
 <p><a id="Alignment-SearchFieldY"></a></p>
-<h3 id="parameter-searchfieldy"><span class="enumerate-headings-plugin enumerate-heading-plugin">1.2.4</span> Parameter <code>SearchFieldY</code></h3>
+<h3 id="parameter-searchfieldy"><span class="enumerate-headings-plugin enumerate-heading-plugin">1.2.5</span> Parameter <code>SearchFieldY</code></h3>
 <p>Section: <a href="#section-alignment">1.2 Alignment</a></p>
 <p>Default Value: <code>20</code></p>
 <p>Unit: Pixels</p>
