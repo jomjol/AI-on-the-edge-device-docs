@@ -1625,10 +1625,10 @@
         - Set to given value (value &gt;= 0), e.g. <code>/setPreValue?numbers=main&amp;value=1234.5678</code><br/>
            * <code>numbers=</code> Provide name of number sequence, e.g. main
            * <code>value=</code> provide the value to be set</p>
-<div class="language-text highlight"><pre><span></span><code>    - Set to actual RAW value (value &lt; 0, a valid RAW value is mandatory), e.g. `/setPreValue?numbers=main&amp;value=-1`
-       * `numbers=` Provide name of number sequence, e.g. main
-       * `value=` provide yna negative number
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a href="#__codelineno-0-1" id="__codelineno-0-1" name="__codelineno-0-1"></a>    - Set to actual RAW value (value &lt; 0, a valid RAW value is mandatory), e.g. `/setPreValue?numbers=main&amp;value=-1`
+</span><span id="__span-0-2"><a href="#__codelineno-0-2" id="__codelineno-0-2" name="__codelineno-0-2"></a>       * `numbers=` Provide name of number sequence, e.g. main
+</span><span id="__span-0-3"><a href="#__codelineno-0-3" id="__codelineno-0-3" name="__codelineno-0-3"></a>       * `value=` provide yna negative number
+</span></code></pre></div>
 <h3 id="gpio"><span class="enumerate-headings-plugin enumerate-heading-plugin">1.1.3</span> GPIO</h3>
 <ul>
 <li>
@@ -1658,17 +1658,7 @@
 <h3 id="json"><span class="enumerate-headings-plugin enumerate-heading-plugin">1.2.1</span> json</h3>
 <p>Show result in JSON syntax
   - Example: 
-  <code>{
-  "main":
-    {
-      "value": "521.17108",
-      "raw": "521.17108",
-      "pre": "521.17108",
-      "error": "no error",
-      "rate": "0.023780",
-      "timestamp": "2023-01-13T16:00:42+0100"
-    }
-  }</code></p>
+  <code>{ "main": { "value": "521.17108", "raw": "521.17108", "pre": "521.17108", "error": "no error", "rate": "0.023780", "timestamp": "2023-01-13T16:00:42+0100" } }</code></p>
 <h3 id="value"><span class="enumerate-headings-plugin enumerate-heading-plugin">1.2.2</span> value</h3>
 <p>Show single result values
   - The <code>value</code> entrypoint also support parameters:
